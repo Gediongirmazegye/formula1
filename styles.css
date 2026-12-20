@@ -87,3 +87,76 @@ img {
 /* ===== Lists ===== */
 ul, ol { padding-left: 1.5rem; }
 li { margin-bottom: 0.5rem; }
+
+/* ===== Home page ===== */
+.hero {
+  max-width: 1100px;
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  background: var(--card);
+  border-radius: 10px;
+}
+
+.tagline {
+  color: var(--red);
+  font-weight: 700;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+}
+
+nav[aria-label="Primary Page Navigation"] {
+  background: var(--bg-dark);
+  border-radius: 10px;
+  padding: 1rem 1.5rem 1.5rem;
+  margin: 1.5rem 0;
+}
+
+nav[aria-label="Primary Page Navigation"] ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.75rem;
+}
+
+nav[aria-label="Primary Page Navigation"] li { margin: 0; }
+
+nav[aria-label="Primary Page Navigation"] a {
+  display: block;
+  height: 100%;
+  padding: 0.7rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--red);
+  border-radius: 8px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.2s;
+}
+
+nav[aria-label="Primary Page Navigation"] a:hover {
+  background: var(--red);
+  transform: translateY(-2px);
+}
+
+/* "Next Page" link at the bottom of pages */
+body > p {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1.25rem 3rem;
+}
+
+body > p a,
+footer > a {
+  display: inline-block;
+  padding: 0.5rem 1.3rem;
+  background: var(--red);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+body > p a:hover,
+footer > a:hover { background: var(--red-light); }
