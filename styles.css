@@ -46,7 +46,6 @@ p { max-width: 75ch; }
 strong { color: #fff; }
 
 a { color: var(--red-light); }
-a:hover { color: #fff; }
 
 hr {
   border: 0;
@@ -125,35 +124,27 @@ nav[aria-label="Primary Page Navigation"] a {
   color: #fff;
   text-decoration: none;
   font-weight: 600;
-  transition: background 0.2s, transform 0.2s;
-}
-
-nav[aria-label="Primary Page Navigation"] a:hover {
-  background: var(--red);
-  transform: translateY(-2px);
 }
 
 body > p {
-  max-width: 1000px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: 0 1.25rem 3rem;
 }
+
 body > p a,
 footer > a {
   display: inline-block;
-  padding: 0.5rem 1.3rem;
+  padding: 0.6rem 1.5rem;
   background: var(--red);
   color: #fff;
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: none;
   border-radius: 6px;
-  transition: background 0.2s;
 }
-body > p a:hover,
-footer > a:hover { background: var(--red-light); }
 
 table {
-  display: block;           
+  display: block;
   overflow-x: auto;
   width: 100%;
   border-collapse: collapse;
@@ -180,14 +171,13 @@ th, td {
 
 th {
   background: var(--red);
-  color: #fff;
+  color: #fdfdfd;
   text-transform: uppercase;
   font-size: 0.78rem;
   letter-spacing: 1px;
 }
 
 tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.04); }
-tbody tr:hover { background: rgba(225, 6, 0, 0.18); }
 
 article {
   background: var(--bg);
